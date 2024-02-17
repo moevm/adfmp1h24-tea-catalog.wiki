@@ -1,6 +1,5 @@
 # Макет UI
-![](https://drive.google.com/drive/folders/1z5PvyEroQDZTjZz9p1K4zbY5x1uaLVie)
-
+![Макет](https://drive.google.com/drive/folders/1z5PvyEroQDZTjZz9p1K4zbY5x1uaLVie)
 # Сценарий использования
 ### №1 Сценарий использования “Просмотр чая”
 
