@@ -1,5 +1,5 @@
 # Макет UI
-![Frame 34513](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71750688/98d78046-3a1a-432c-b70e-ece402e94272)
+![Frame 34513](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71750688/73dbeb12-6297-4c3c-b4fa-d0d90033e178)
 
 # Сценарий использования
 ### №1 Сценарий использования “Просмотр чая”
