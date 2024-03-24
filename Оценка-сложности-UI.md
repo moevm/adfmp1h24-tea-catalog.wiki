@@ -133,7 +133,7 @@
 
 ![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/b4d27c38-e820-4d35-969d-c6677ff0a0b4)
 ![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/438c9775-88b8-4ac0-a7bb-748cbb6efcdb)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/238a6d7c-0e24-4f9e-8754-a11af0c6f0b3)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/238a6d7c-0e24-4f9e-8754-a11af0c6f0b3 | width=100)
 
 
 
