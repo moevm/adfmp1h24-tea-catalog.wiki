@@ -92,9 +92,10 @@
 
 Требуется 3 клика и прокрутка
 
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/b5c5653c-24ab-4862-bff3-2a4a12482c40)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/4a6273e3-5212-4e2f-97a9-9f6dc8d43421)
-
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/af83b861-2dd0-49c7-990a-1de19a7c174b)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/dc6a7f8a-653e-4e31-988d-48ea62b6b77a)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/06e8302f-18b3-4789-8256-c71c45cd2e4a)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/c6ef2377-250b-41d6-b018-e5d278e5b710)
 
 ### Добавление чая
 
@@ -115,10 +116,11 @@
 
 Требуется 4 клика и прокрутка
 
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/1b60c584-4ffb-4fe0-845b-86749d1f795e)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/f69de726-f79b-403c-a0aa-b2850cbf5b19)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/77de1d22-0f0f-4041-8bef-3f66ad4f9107)
-
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/af83b861-2dd0-49c7-990a-1de19a7c174b)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/dc6a7f8a-653e-4e31-988d-48ea62b6b77a)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/06e8302f-18b3-4789-8256-c71c45cd2e4a)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/f2615a63-ac94-4bfb-b3d6-1a1e2917e6b1)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/735633a1-7f33-4cc8-bd32-18acf57d33c3)
 
 ### Использование фильтрации
 
