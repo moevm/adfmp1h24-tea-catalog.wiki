@@ -124,8 +124,18 @@
 
 Требуется 5 кликов и 1 прокрутка
 
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/d5c3b766-9e7e-40f1-b8a5-b9cbfde2ed2d)
-
+<p align="center">
+<img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/634c7437-cbfd-42bf-8925-7ba7ee3e7697" width=400 />
+</p>
+<p align="center">
+<img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/9b2852bf-63ad-4220-8b3f-fa2d65c5f052" width=400 />
+</p>
+<p align="center">
+<img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/f4120203-4462-4e94-ad69-1e2354cd2cfb" width=400 />
+</p>
+<p align="center">
+<img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/42211a65-e5c4-4d1c-addd-4bf6846628fd" width=400 />
+</p>
 
 ### Просмотр чаепития
 
