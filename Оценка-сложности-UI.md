@@ -150,6 +150,26 @@
 <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/238a6d7c-0e24-4f9e-8754-a11af0c6f0b3" width=400/>
 </p>
 
+### Добавление чаепития
+<p align="center">
+<img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/09312d8d-19b2-4a50-89f2-8ba858d64abe" width=400/>
+</p>
+<p align="center">
+<img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/be8e6819-0fe9-4511-a3ae-5f0691b4144a" width=400/>
+</p>
+<p align="center">
+<img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/0ad45123-0580-4a02-9a3c-cec3796e2dfa" width=400/>
+</p>
+<p align="center">
+<img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/620b3e72-8c69-4793-96a4-1bd94ed6e0b5" width=400/>
+</p>
+<p align="center">
+<img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/c3801497-d222-49a9-9482-40102467cbf7" width=400/>
+</p>
+<p align="center">
+<img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/e2665748-3a8a-4acf-9202-d35b301a15b6" width=400/>
+</p>
+
 ## Вывод по итогам сравнения
 Наше приложение требует меньше или столько же действий во всех случаях, следовательно приложение не требует улучшений.
 
