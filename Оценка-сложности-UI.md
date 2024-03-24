@@ -151,6 +151,9 @@
 </p>
 
 ### Добавление чаепития
+
+требуется 6 кликов и 1 прокрутка
+
 <p align="center">
 <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/09312d8d-19b2-4a50-89f2-8ba858d64abe" width=400/>
 </p>
