@@ -92,35 +92,74 @@
 
 Требуется 3 клика и прокрутка
 
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/af83b861-2dd0-49c7-990a-1de19a7c174b)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/dc6a7f8a-653e-4e31-988d-48ea62b6b77a)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/06e8302f-18b3-4789-8256-c71c45cd2e4a)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/c6ef2377-250b-41d6-b018-e5d278e5b710)
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/af83b861-2dd0-49c7-990a-1de19a7c174b" width=400 />
+    </p>
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/dc6a7f8a-653e-4e31-988d-48ea62b6b77a" width=400 />
+    </p>
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/06e8302f-18b3-4789-8256-c71c45cd2e4a" width=400 />
+    </p>
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/c6ef2377-250b-41d6-b018-e5d278e5b710" width=400 />
+    </p>
+<p align="center">
+    <img src="" width=400 />
+    </p>
 
 ### Добавление чая
 
 Требуется 6 кликов, 2 прокрутки, ввод текста, выбор фото и физическая кнопка
 
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/de0aeff9-be60-4f41-910a-7d340e97eddc)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/26432556-106b-4666-b5a4-087b53373c91)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/e0331691-2363-4504-acd6-e22a31359bc2)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/8611cf78-359a-49ef-91a8-30504f5c9e11)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/c8ab43bf-9d5e-4b9c-804b-89f2f70ef03d)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/c90793b6-88bd-4512-b26a-39b1e82a451b)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/960dcb1f-8e15-4c19-a294-94d44b47b997)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/1a1086d4-7dd0-4fd8-aac3-3910d5f0d36a)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/81c66fe5-47a8-4a78-994b-4b6f26973a42)
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/de0aeff9-be60-4f41-910a-7d340e97eddc" width=400 />
+    </p>
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/26432556-106b-4666-b5a4-087b53373c91" width=400 />
+    </p>
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/e0331691-2363-4504-acd6-e22a31359bc2" width=400 />
+    </p>
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/8611cf78-359a-49ef-91a8-30504f5c9e11" width=400 />
+    </p>
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/c8ab43bf-9d5e-4b9c-804b-89f2f70ef03d" width=400 />
+    </p>
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/c90793b6-88bd-4512-b26a-39b1e82a451b" width=400 />
+    </p>
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/960dcb1f-8e15-4c19-a294-94d44b47b997" width=400 />
+    </p>
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/1a1086d4-7dd0-4fd8-aac3-3910d5f0d36a" width=400 />
+    </p>
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/81c66fe5-47a8-4a78-994b-4b6f26973a42" width=400 />
+    </p>
 
 
 ### Добавление чая в избранное
 
 Требуется 4 клика и прокрутка
 
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/af83b861-2dd0-49c7-990a-1de19a7c174b)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/dc6a7f8a-653e-4e31-988d-48ea62b6b77a)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/06e8302f-18b3-4789-8256-c71c45cd2e4a)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/f2615a63-ac94-4bfb-b3d6-1a1e2917e6b1)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/735633a1-7f33-4cc8-bd32-18acf57d33c3)
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/af83b861-2dd0-49c7-990a-1de19a7c174b" width=400 />
+    </p>
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/dc6a7f8a-653e-4e31-988d-48ea62b6b77a" width=400 />
+    </p>
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/06e8302f-18b3-4789-8256-c71c45cd2e4a" width=400 />
+    </p>
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/f2615a63-ac94-4bfb-b3d6-1a1e2917e6b1" width=400 />
+    </p>
+<p align="center">
+    <img src="https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/735633a1-7f33-4cc8-bd32-18acf57d33c3" width=400 />
+    </p>
 
 ### Использование фильтрации
 
