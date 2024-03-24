@@ -76,7 +76,7 @@
 
 |                       | Просмотр чая | Добавление чая | Добавление чая в избранное | Использование фильтрации | Просмотр чаепития | Добавление чаепития | 
 |-----------------------|--------------|----------------|----------------------------|--------------------------|-------------------|---------------------|
-| Клик                  | 1            | 6              | 2                          | 5                        | 3                 | 6                   |
+| Клик                  | 3            | 6              | 4                          | 5                        | 3                 | 6                   |
 | Двойной клик          | 0            | 0              | 0                          | 0                        | 0                 | 0                   |
 | Множественное касание | 0            | 0              | 0                          | 0                        | 0                 | 0                   |
 | Микрофон              | 0            | 0              | 0                          | 0                        | 0                 | 0                   |
@@ -85,16 +85,17 @@
 | Прокрутка             | 0            | 2              | 0                          | 1                        | 1                 | 1                   |
 | Ввод текста           | 0            | 1              | 0                          | 0                        | 0                 | 0                   |
 | Фотография            | 0            | 1              | 0                          | 0                        | 0                 | 0                   |
-| Итого                 | 1            | 11             | 2                          | 6                        | 4                 | 7                   |
+| Итого                 | 3            | 11             | 4                          | 6                        | 4                 | 7                   |
 
 ## Сценарии использования
 ### Просмотр чая
 
-Требуется один клик
+Требуется 3 клика
 
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/b5c5653c-24ab-4862-bff3-2a4a12482c40)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/4a6273e3-5212-4e2f-97a9-9f6dc8d43421)
-
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/b72d29bc-0d9c-4827-b534-f5d72aa839de)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/57cc40ee-bb3d-4b8b-b488-c58c6973d958)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/260a8cd2-276b-4d02-a56a-062c56c4c8eb)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/f69de726-f79b-403c-a0aa-b2850cbf5b19)
 
 ### Добавление чая
 
@@ -113,10 +114,11 @@
 
 ### Добавление чая в избранное
 
-Требуется 2 клика
+Требуется 4 клика
 
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/1b60c584-4ffb-4fe0-845b-86749d1f795e)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/f69de726-f79b-403c-a0aa-b2850cbf5b19)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/b72d29bc-0d9c-4827-b534-f5d72aa839de)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/57cc40ee-bb3d-4b8b-b488-c58c6973d958)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/260a8cd2-276b-4d02-a56a-062c56c4c8eb)
 ![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/77de1d22-0f0f-4041-8bef-3f66ad4f9107)
 
 
