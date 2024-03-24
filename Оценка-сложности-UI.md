@@ -76,26 +76,25 @@
 
 |                       | Просмотр чая | Добавление чая | Добавление чая в избранное | Использование фильтрации | Просмотр чаепития | Добавление чаепития | 
 |-----------------------|--------------|----------------|----------------------------|--------------------------|-------------------|---------------------|
-| Клик                  | 3            | 6              | 4                          | 5                        | 3                 | 6                   |
+| Клик                  | 1            | 6              | 2                          | 5                        | 3                 | 6                   |
 | Двойной клик          | 0            | 0              | 0                          | 0                        | 0                 | 0                   |
 | Множественное касание | 0            | 0              | 0                          | 0                        | 0                 | 0                   |
 | Микрофон              | 0            | 0              | 0                          | 0                        | 0                 | 0                   |
 | Ожидание              | 0            | 0              | 0                          | 0                        | 0                 | 0                   |
 | Физические кнопки     | 0            | 1              | 0                          | 0                        | 0                 | 0                   |
-| Прокрутка             | 1            | 2              | 1                          | 1                        | 1                 | 1                   |
+| Прокрутка             | 0            | 2              | 0                          | 1                        | 1                 | 1                   |
 | Ввод текста           | 0            | 1              | 0                          | 0                        | 0                 | 0                   |
 | Фотография            | 0            | 1              | 0                          | 0                        | 0                 | 0                   |
-| Итого                 | 4            | 11             | 5                          | 6                        | 4                 | 7                   |
+| Итого                 | 1            | 11             | 2                          | 6                        | 4                 | 7                   |
 
 ## Сценарии использования
 ### Просмотр чая
 
-Требуется 3 клика и скролл
+Требуется один клик
 
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/b72d29bc-0d9c-4827-b534-f5d72aa839de)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/57cc40ee-bb3d-4b8b-b488-c58c6973d958)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/260a8cd2-276b-4d02-a56a-062c56c4c8eb)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/25fbc154-3fa2-4df6-8c4d-a007317f74b2)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/b5c5653c-24ab-4862-bff3-2a4a12482c40)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/4a6273e3-5212-4e2f-97a9-9f6dc8d43421)
+
 
 ### Добавление чая
 
@@ -114,11 +113,9 @@
 
 ### Добавление чая в избранное
 
-Требуется 4 клика и скролл
+Требуется 2 клика
 
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/b72d29bc-0d9c-4827-b534-f5d72aa839de)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/57cc40ee-bb3d-4b8b-b488-c58c6973d958)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/260a8cd2-276b-4d02-a56a-062c56c4c8eb)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/1b60c584-4ffb-4fe0-845b-86749d1f795e)
 ![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/f69de726-f79b-403c-a0aa-b2850cbf5b19)
 ![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/77de1d22-0f0f-4041-8bef-3f66ad4f9107)
 
@@ -126,4 +123,17 @@
 ### Использование фильтрации
 
 Требуется 5 кликов и 1 прокрутка
+
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/d5c3b766-9e7e-40f1-b8a5-b9cbfde2ed2d)
+
+
+### Просмотр чаепития
+
+Требуется 3 клика и 1 прокрутка
+
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/b4d27c38-e820-4d35-969d-c6677ff0a0b4)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/438c9775-88b8-4ac0-a7bb-748cbb6efcdb)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/41806088/238a6d7c-0e24-4f9e-8754-a11af0c6f0b3)
+
+
 
