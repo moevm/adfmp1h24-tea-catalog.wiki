@@ -118,3 +118,9 @@
 ![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/1b60c584-4ffb-4fe0-845b-86749d1f795e)
 ![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/f69de726-f79b-403c-a0aa-b2850cbf5b19)
 ![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/77de1d22-0f0f-4041-8bef-3f66ad4f9107)
+
+
+### Использование фильтрации
+
+Требуется 5 кликов и 1 прокрутка
+
