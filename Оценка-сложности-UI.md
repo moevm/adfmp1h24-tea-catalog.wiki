@@ -95,7 +95,7 @@
 ![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/b72d29bc-0d9c-4827-b534-f5d72aa839de)
 ![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/57cc40ee-bb3d-4b8b-b488-c58c6973d958)
 ![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/260a8cd2-276b-4d02-a56a-062c56c4c8eb)
-![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/f69de726-f79b-403c-a0aa-b2850cbf5b19)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/25fbc154-3fa2-4df6-8c4d-a007317f74b2)
 
 ### Добавление чая
 
@@ -119,6 +119,7 @@
 ![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/b72d29bc-0d9c-4827-b534-f5d72aa839de)
 ![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/57cc40ee-bb3d-4b8b-b488-c58c6973d958)
 ![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/260a8cd2-276b-4d02-a56a-062c56c4c8eb)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/f69de726-f79b-403c-a0aa-b2850cbf5b19)
 ![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/77de1d22-0f0f-4041-8bef-3f66ad4f9107)
 
 
