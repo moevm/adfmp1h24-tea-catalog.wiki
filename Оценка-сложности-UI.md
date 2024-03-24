@@ -76,13 +76,45 @@
 
 |                       | Просмотр чая | Добавление чая | Добавление чая в избранное | Использование фильтрации | Просмотр чаепития | Добавление чаепития | 
 |-----------------------|--------------|----------------|----------------------------|--------------------------|-------------------|---------------------|
-| Клик                  | 1            | 2              | 2                          | 5                        | 3                 | 6                   |
+| Клик                  | 1            | 6              | 2                          | 5                        | 3                 | 6                   |
 | Двойной клик          | 0            | 0              | 0                          | 0                        | 0                 | 0                   |
 | Множественное касание | 0            | 0              | 0                          | 0                        | 0                 | 0                   |
 | Микрофон              | 0            | 0              | 0                          | 0                        | 0                 | 0                   |
 | Ожидание              | 0            | 0              | 0                          | 0                        | 0                 | 0                   |
-| Физические кнопки     | 0            | 0              | 0                          | 0                        | 0                 | 0                   |
-| Прокрутка             | 1            | 0              | 0                          | 1                        | 1                 | 1                   |
-| Ввод текста           | 0            | 2              | 0                          | 0                        | 0                 | 0                   |
+| Физические кнопки     | 0            | 1              | 0                          | 0                        | 0                 | 0                   |
+| Прокрутка             | 0            | 2              | 0                          | 1                        | 1                 | 1                   |
+| Ввод текста           | 0            | 1              | 0                          | 0                        | 0                 | 0                   |
 | Фотография            | 0            | 1              | 0                          | 0                        | 0                 | 0                   |
-| Итого                 | 2            | 5              | 2                          | 6                        | 4                 | 7                   |
+| Итого                 | 1            | 11             | 2                          | 6                        | 4                 | 7                   |
+
+## Сценарии использования
+### Просмотр чая
+
+Требуется один клик
+
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/b5c5653c-24ab-4862-bff3-2a4a12482c40)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/4a6273e3-5212-4e2f-97a9-9f6dc8d43421)
+
+
+### Добавление чая
+
+Требуется 6 кликов, 2 прокрутки, ввод текста, выбор фото и физическая кнопка
+
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/de0aeff9-be60-4f41-910a-7d340e97eddc)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/26432556-106b-4666-b5a4-087b53373c91)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/e0331691-2363-4504-acd6-e22a31359bc2)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/8611cf78-359a-49ef-91a8-30504f5c9e11)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/c8ab43bf-9d5e-4b9c-804b-89f2f70ef03d)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/c90793b6-88bd-4512-b26a-39b1e82a451b)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/960dcb1f-8e15-4c19-a294-94d44b47b997)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/1a1086d4-7dd0-4fd8-aac3-3910d5f0d36a)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/81c66fe5-47a8-4a78-994b-4b6f26973a42)
+
+
+### Добавление чая в избранное
+
+Требуется 2 клика
+
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/1b60c584-4ffb-4fe0-845b-86749d1f795e)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/f69de726-f79b-403c-a0aa-b2850cbf5b19)
+![image](https://github.com/moevm/adfmp1h24-tea-catalog/assets/71726365/77de1d22-0f0f-4041-8bef-3f66ad4f9107)
